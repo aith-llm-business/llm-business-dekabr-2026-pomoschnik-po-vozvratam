@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from context_builder import DATA, ContextBuilder
-from pipeline import StopRun, is_solved, load_env, run_task
+from pipeline import StopRun, cost_fields, is_solved, load_env, run_task
 
 
 def read_jsonl(path):
@@ -50,7 +50,8 @@ def main():
                         sys.exit(f"Прогон остановлен. {error}")
                     row = {"model": model, "request_id": req["id"], "repeat": repeat,
                            "started_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                           **run, "solved": is_solved(run, allowed[req["id"]])}
+                           **run, **cost_fields(run, tariffs["models"].get(model), tariffs["usd_rub"]),
+                           "solved": is_solved(run, allowed[req["id"]])}
                     log.write(json.dumps(row, ensure_ascii=False) + "\n")
                     log.flush()
                     print(repeat, req["id"], model, run["status"], f"{run['seconds']:.1f} с",

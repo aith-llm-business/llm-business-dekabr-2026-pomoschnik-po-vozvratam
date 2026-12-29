@@ -118,3 +118,24 @@ def is_solved(run, allowed):
     """Решение совпало с эталоном, а пункты взяты только из контекста."""
     answer = run["answer"]
     return bool(answer) and answer["decision"] in allowed and set(answer["rules"]) <= set(run["context_rules"])
+
+
+def known(run, field):
+    return sum(call[field] or 0 for call in run["calls"])
+
+
+def run_cost(run, tariff):
+    """Доллары. Токены из кэша входят во входные и считаются один раз, по своему тарифу."""
+    cached = known(run, "cached_tokens")
+    fresh = known(run, "input_tokens") - cached
+    return (fresh * tariff["input"] + cached * tariff["cached"]
+            + known(run, "output_tokens") * tariff["output"]) / 1e6
+
+
+def cost_fields(run, tariff, rate):
+    """Поля журнала: число вызовов, токены и стоимость запуска вместе с повторами. Без тарифа стоимость неизвестна."""
+    usd = run_cost(run, tariff) if tariff else None
+    return {"n_calls": len(run["calls"]), "input_tokens": known(run, "input_tokens"),
+            "cached_tokens": known(run, "cached_tokens"), "output_tokens": known(run, "output_tokens"),
+            "cost_usd": None if usd is None else round(usd, 9),
+            "cost_rub": None if usd is None else round(usd * rate, 7)}

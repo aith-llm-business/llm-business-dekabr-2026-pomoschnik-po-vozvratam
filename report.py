@@ -5,6 +5,7 @@ import math
 from pathlib import Path
 
 from context_builder import DATA
+from pipeline import known, run_cost
 from run_models import read_jsonl
 
 ROOT = DATA.parent
@@ -23,18 +24,6 @@ def total(run, field):
     """Сумма по всем вызовам запуска или None, если хотя бы один вызов не вернул расход."""
     values = [call[field] for call in run["calls"]]
     return None if any(v is None for v in values) else sum(values)
-
-
-def known(run, field):
-    return sum(call[field] or 0 for call in run["calls"])
-
-
-def run_cost(run, tariff):
-    """Доллары. Токены из кэша входят во входные и считаются один раз, по своему тарифу."""
-    cached = known(run, "cached_tokens")
-    fresh = known(run, "input_tokens") - cached
-    return (fresh * tariff["input"] + cached * tariff["cached"]
-            + known(run, "output_tokens") * tariff["output"]) / 1e6
 
 
 def model_stats(runs, tariff, rate, fixed):

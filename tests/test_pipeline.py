@@ -64,6 +64,11 @@ class PipelineTest(unittest.TestCase):
         self.assertFalse(pipeline.is_solved(run, ["reject"]))
         # 600 обычных + 400 из кэша + 100 выходных
         self.assertAlmostEqual(report.run_cost(run, TARIFF), (600 + 40 + 1000) / 1e6)
+        fields = pipeline.cost_fields(run, TARIFF, 80)
+        self.assertEqual(fields["n_calls"], len(run["calls"]))
+        self.assertAlmostEqual(fields["cost_usd"], 0.00164)
+        self.assertAlmostEqual(fields["cost_rub"], 0.1312)
+        self.assertIsNone(pipeline.cost_fields(run, None, 80)["cost_rub"])
 
     def test_bad_format_is_retried_and_paid(self):
         run = self.run_with(reply("не JSON"), reply(GOOD))
