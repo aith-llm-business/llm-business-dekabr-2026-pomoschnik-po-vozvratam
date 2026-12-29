@@ -1,0 +1,214 @@
+[
+  {
+    "order_id": "1001",
+    "delivered_at": "2026-12-10",
+    "items": [
+      {
+        "name": "футболка",
+        "category": "одежда"
+      }
+    ]
+  },
+  {
+    "order_id": "1002",
+    "delivered_at": "2026-12-20",
+    "items": [
+      {
+        "name": "наушники",
+        "category": "электроника"
+      }
+    ]
+  },
+  {
+    "order_id": "1003",
+    "delivered_at": "2026-12-10",
+    "items": [
+      {
+        "name": "электрочайник",
+        "category": "электроника"
+      }
+    ]
+  },
+  {
+    "order_id": "1004",
+    "delivered_at": "2026-12-01",
+    "items": [
+      {
+        "name": "кроссовки",
+        "category": "обувь"
+      }
+    ]
+  },
+  {
+    "order_id": "1005",
+    "delivered_at": "2026-12-15",
+    "items": [
+      {
+        "name": "платье",
+        "category": "одежда"
+      },
+      {
+        "name": "туфли",
+        "category": "обувь"
+      }
+    ]
+  },
+  {
+    "order_id": "1006",
+    "delivered_at": "2026-12-18",
+    "items": [
+      {
+        "name": "комплект нижнего белья",
+        "category": "нижнее бельё"
+      }
+    ]
+  },
+  {
+    "order_id": "1007",
+    "delivered_at": "2026-12-16",
+    "items": [
+      {
+        "name": "крем для лица",
+        "category": "косметика"
+      }
+    ]
+  },
+  {
+    "order_id": "1008",
+    "delivered_at": "2026-12-19",
+    "items": [
+      {
+        "name": "кружка с гравировкой",
+        "category": "персональный товар"
+      }
+    ]
+  },
+  {
+    "order_id": "1009",
+    "delivered_at": "2026-12-12",
+    "items": [
+      {
+        "name": "плед",
+        "category": "товары для дома"
+      }
+    ]
+  },
+  {
+    "order_id": "1010",
+    "delivered_at": "2026-12-05",
+    "items": [
+      {
+        "name": "настольная лампа",
+        "category": "товары для дома"
+      }
+    ]
+  },
+  {
+    "order_id": "1011",
+    "delivered_at": "2026-11-10",
+    "items": [
+      {
+        "name": "куртка",
+        "category": "одежда"
+      }
+    ]
+  },
+  {
+    "order_id": "1012",
+    "delivered_at": "2026-12-17",
+    "items": [
+      {
+        "name": "смартфон",
+        "category": "электроника"
+      }
+    ]
+  },
+  {
+    "order_id": "1013",
+    "delivered_at": "2026-12-20",
+    "items": [
+      {
+        "name": "подарочный сертификат",
+        "category": "подарочный сертификат"
+      }
+    ]
+  },
+  {
+    "order_id": "1014",
+    "delivered_at": null,
+    "items": [
+      {
+        "name": "пальто",
+        "category": "одежда"
+      }
+    ]
+  },
+  {
+    "order_id": "1015",
+    "delivered_at": "2026-12-14",
+    "items": [
+      {
+        "name": "книга рецептов",
+        "category": "книги"
+      }
+    ]
+  },
+  {
+    "order_id": "1016",
+    "delivered_at": "2026-12-08",
+    "items": [
+      {
+        "name": "джинсы",
+        "category": "одежда"
+      },
+      {
+        "name": "рубашка",
+        "category": "одежда"
+      },
+      {
+        "name": "ремень",
+        "category": "одежда"
+      }
+    ]
+  },
+  {
+    "order_id": "1017",
+    "delivered_at": "2026-09-01",
+    "items": [
+      {
+        "name": "ноутбук",
+        "category": "электроника"
+      }
+    ]
+  },
+  {
+    "order_id": "1018",
+    "delivered_at": "2026-12-22",
+    "items": [
+      {
+        "name": "ваза",
+        "category": "товары для дома"
+      }
+    ]
+  },
+  {
+    "order_id": "1019",
+    "delivered_at": "2026-11-24",
+    "items": [
+      {
+        "name": "ботинки",
+        "category": "обувь"
+      }
+    ]
+  },
+  {
+    "order_id": "1020",
+    "delivered_at": "2026-12-09",
+    "items": [
+      {
+        "name": "тушь для ресниц",
+        "category": "косметика"
+      }
+    ]
+  }
+]

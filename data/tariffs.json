@@ -1,0 +1,14 @@
+{
+  "source": "https://openrouter.ai/api/v1/models",
+  "checked_at": "2026-12-24",
+  "note": "Доллары за 1 млн токенов. Справочные тарифы OpenRouter: счёт шлюза Disputa может отличаться.",
+  "usd_rub": 82.3316,
+  "usd_rub_source": "https://www.akm.ru/news/tsb_rf_ustanovil_ofitsialnyy_kurs_dollara_ssha_na_24_dekabrya_v_82_3316_rub/",
+  "fixed_rub_per_month": 0,
+  "models": {
+    "openai/gpt-oss-20b": {"input": 0.03, "cached": 0.03, "output": 0.13, "open": true},
+    "gpt-6-luna": {"input": 0.10, "cached": 0.01, "output": 0.50, "open": false},
+    "claude-haiku-5-5": {"input": 0.10, "cached": 0.01, "output": 0.50, "open": false},
+    "gpt-6.1-terra": {"input": 1.00, "cached": 0.05, "output": 5.00, "open": false}
+  }
+}
