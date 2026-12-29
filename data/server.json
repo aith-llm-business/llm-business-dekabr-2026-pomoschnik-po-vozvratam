@@ -1,0 +1,19 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "weights": "https://huggingface.co/openai/gpt-oss-20b",
+  "license": "Apache 2.0",
+  "price_rub": 780092,
+  "price_source": "https://serverict.com/servers-gpu/huawei/huawei-rtx-4090-nvidia/ (цена «от», 24.12.2026)",
+  "life_months": 36,
+  "hosting_rub_month": 5000,
+  "maintenance_rub_month": 6000,
+  "idle_kw": 0.25,
+  "extra_load_kw": 0.45,
+  "electricity_rub_kwh": 8,
+  "output_tokens_per_second": {"осторожная оценка": 45, "оптимистичная оценка": 225},
+  "speed_source": "https://markaicode.com/benchmarks/groq-mixtral-rtx-4090-throughput-benchmark/ (сводка чужих замеров: 45–225 токенов/с)",
+  "input_tokens_per_second": 1000,
+  "hours_per_month": 360,
+  "peak_factor": 3,
+  "assumptions": "Допущения автора: срок службы, размещение, обслуживание (4 часа по 1500 ₽), мощность, тариф на электричество, скорость чтения входа, 12 часов работы в день, пик втрое выше среднего, запросы по одному."
+}

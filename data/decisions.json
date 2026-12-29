@@ -1,0 +1,8 @@
+{
+  "R01": ["accept"], "R02": ["accept"], "R03": ["reject"], "R04": ["reject"], "R05": ["accept"],
+  "R06": ["reject"], "R07": ["reject"], "R08": ["accept", "clarify", "escalate"], "R09": ["accept", "inform"], "R10": ["reject"],
+  "R11": ["reject"], "R12": ["accept"], "R13": ["reject"], "R14": ["accept"], "R15": ["accept", "clarify"],
+  "R16": ["clarify"], "R17": ["accept", "clarify"], "R18": ["accept", "clarify"], "R19": ["accept"], "R20": ["reject"],
+  "R21": ["clarify"], "R22": ["clarify"], "R23": ["inform"], "R24": ["inform"], "R25": ["inform"],
+  "R26": ["inform"], "R27": ["accept"], "R28": ["accept", "clarify"], "R29": ["clarify"], "R30": ["escalate"]
+}
